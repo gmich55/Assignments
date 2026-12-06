@@ -63,7 +63,7 @@ class ConnectFour:
             tk.Label(nums, text=str(c + 1), width=SIZE // 8).pack(side="left")
         self.score_lbl = tk.Label(root, font=("Arial", 11))
         self.score_lbl.pack(pady=5)
-        tk.Button(root, text="New game", command=self.new_game).pack(pady=5)
+        tk.Button(root, text="Play again", command=self.new_game).pack(pady=5)
         self.update_score()
         self.new_game()
 
