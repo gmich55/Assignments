@@ -71,7 +71,7 @@ def play():
             break
         if full(b):
             sb(b)
-            print("It's a draw!")
+            print("draw!")
             break
         turn = 1 - turn
 
